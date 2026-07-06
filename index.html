@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineUZ | Professional Minecraft Hamjamiyati va Portal</title>
+    <meta name="description"
+        content="Jahongir Abduraxmonov Oripovich tomonidan asos solingan eng ilg'or va professional Minecraft portali. Serverlar, modlar, xaritalar va premium terilar.">
+    <meta name="keywords"
+        content="Minecraft, Uzbekistan, MineUZ, Jahongir Abduraxmonov, Minecraft serverlar, o'zbekcha minecraft, modlar, xaritalar, skinlar">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Rajdhani:wght@500;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar-container">
+        <nav class="navbar" id="navbar">
+            <a href="#" class="nav-logo">
+                <i class="fa-solid fa-cube minecraft-logo-icon"></i> MINE<span>UZ</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Bosh Sahifa</a></li>
+                <li><a href="#about" class="nav-link">Biz Haqimizda</a></li>
+                <li><a href="#categories" class="nav-link">Kategoriyalar</a></li>
+                <li><a href="#stats" class="nav-link">Statistika</a></li>
+                <li><a href="#contact" class="nav-link">Bog'lanish</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary btn-glow" id="play-btn">
+                    <i class="fa-solid fa-gamepad"></i> O'ynash
+                </button>
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Menu toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-content-container container">
+                <div class="hero-text animate-fade-in">
+                    <span class="badge"><i class="fa-solid fa-fire"></i> Yangi Mavsum Boshlandi!</span>
+                    <h1>O'zbekistondagi Eng Professional <br><span class="gradient-text">Minecraft</span> Portali</h1>
+                    <p class="hero-description">
+                        Biz eng ilg'or texnologiyalarga asoslangan serverlar, noyob o'yin rejimlari va yuqori sifatli
+                        modlar/resurslar dunyosini taqdim etamiz. O'z sarguzashtingizni hoziroq boshlang!
+                    </p>
+
+                    <div class="server-connector">
+                        <div class="server-ip-box">
+                            <span class="ip-label">SERVER IP:</span>
+                            <span class="ip-address" id="server-ip">play.mineuz.uz</span>
+                        </div>
+                        <button class="btn btn-accent btn-copy" id="btn-copy-ip">
+                            <i class="fa-solid fa-copy"></i> <span id="copy-text">Nusxalash</span>
+                        </button>
+                    </div>
+
+                    <div class="server-status-info">
+                        <span class="status-indicator online"></span>
+                        <span class="status-text">Server Onlayn: <strong id="player-count">247</strong>/500 faol
+                            o'yinchi</span>
+                        <span class="ping-text"><i class="fa-solid fa-bolt"></i> Ping: <strong
+                                id="ping-value">24ms</strong></span>
+                    </div>
+                </div>
+
+                <div class="hero-visual animate-slide-in">
+                    <div class="portal-card">
+                        <div class="portal-card-glow"></div>
+                        <div class="portal-card-inner">
+                            <div class="card-tag">Boshlang'ich To'plam</div>
+                            <h3>Survival S5</h3>
+                            <p>Yangi o'rmonlar, rivojlangan iqtisodiyot va klan janglari sizni kutmoqda.</p>
+                            <div class="progress-bar-container">
+                                <div class="progress-label"><span>Mavsumiy Level</span> <span>78%</span></div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 78%;"></div>
+                                </div>
+                            </div>
+                            <button class="btn btn-secondary btn-block">
+                                <i class="fa-solid fa-circle-info"></i> Batafsil ma'lumot
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Tashkilotchi va Haqimizda</span>
+                <h2>Bizning Loyiha va <span class="gradient-text">Asoschi</span></h2>
+                <div class="header-divider"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="founder-card card-glow-emerald">
+                    <div class="card-inner">
+                        <div class="avatar-container">
+                            <div class="avatar-ring"></div>
+                            <div class="avatar-image-placeholder">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                        </div>
+                        <h3>Jahongir Abduraxmonov Oripovich</h3>
+                        <span class="founder-title">Bosh rahbar & Tizim administrator</span>
+                        <p class="founder-bio">
+                            "Bizning maqsadimiz — O'zbekistondagi har bir Minecraft ixlosmandiga jahon standartlariga
+                            mos, yuqori tezlikdagi va doimiy himoyalangan o'yin maydonini yaratib berishdir. Har bir
+                            g'oya va yangilik bevosita jamoamiz nazorati ostida amalga oshiriladi."
+                        </p>
+                        <div class="founder-socials">
+                            <a href="#" class="social-link" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="#" class="social-link" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" title="Discord"><i class="fa-brands fa-discord"></i></a>
+                            <a href="mailto:jahongir@mineuz.uz" class="social-link" title="Email"><i
+                                    class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mission-details">
+                    <div class="mission-item">
+                        <div class="mission-icon bg-cyan">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                        <div class="mission-text">
+                            <h4>Kuchli Infrastruktura</h4>
+                            <p>Bizning serverlarimiz ultra tezkor NVMe xotiralar va yuqori chastotali protsessorlar
+                                yordamida kechikishlarsiz (laglarsiz) ishlaydi.</p>
+                        </div>
+                    </div>
+                    <div class="mission-item">
+                        <div class="mission-icon bg-emerald">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div class="mission-text">
+                            <h4>Kiber Xavfsizlik</h4>
+                            <p>DDOS hujumlaridan himoya qilish tizimlari va avtomatik zaxira nusxalari (backup) orqali
+                                o'yinchilarning ma'lumotlari to'liq xavfsiz.</p>
+                        </div>
+                    </div>
+                    <div class="mission-item">
+                        <div class="mission-icon bg-gold">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <div class="mission-text">
+                            <h4>Do'stona Jamiyat</h4>
+                            <p>Faol moderatorlar jamoasi va adolatli qoidalar bilan ziddiyatlarsiz o'yin muhitini
+                                ta'minlaymiz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="categories" class="categories-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Imkoniyatlar dunyosi</span>
+                    <h2>Loyiha <span class="gradient-text">Kategoriyalari</span></h2>
+                    <div class="header-divider"></div>
+                    <p class="section-desc">Kerakli bo'limni tanlang va yuklab oling yoki o'yinga qo'shiling</p>
+                </div>
+
+                <div class="category-tabs">
+                    <button class="tab-btn active" data-category="servers">
+                        <i class="fa-solid fa-server"></i> Serverlar
+                    </button>
+                    <button class="tab-btn" data-category="mods">
+                        <i class="fa-solid fa-gears"></i> Modlar
+                    </button>
+                    <button class="tab-btn" data-category="maps">
+                        <i class="fa-solid fa-map-location-dot"></i> Xaritalar
+                    </button>
+                    <button class="tab-btn" data-category="skins">
+                        <i class="fa-solid fa-shirt"></i> Terilar (Skins)
+                    </button>
+                </div>
+
+                <div class="category-grid" id="category-grid">
+                    <div class="grid-item show" data-item-category="servers">
+                        <div class="item-card glass-card">
+                            <div class="item-badge server-status">Online</div>
+                            <div class="item-icon-wrapper text-emerald">
+                                <i class="fa-solid fa-compass"></i>
+                            </div>
+                            <h3>An'anaviy Survival (Omon Qolish)</h3>
+                            <p>Haqiqiy Minecraft ruhiyati. Rivojlangan iqtisod, do'stlar bilan klanlar va hududni himoya
+                                qilish (claim) tizimi mavjud.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-users"></i> 142/200</span>
+                                <span class="item-tag">Mavsum 5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item show" data-item-category="servers">
+                        <div class="item-card glass-card">
+                            <div class="item-badge server-status">Online</div>
+                            <div class="item-icon-wrapper text-cyan">
+                                <i class="fa-solid fa-cloud"></i>
+                            </div>
+                            <h3>SkyBlock (Sehrli Orollar)</h3>
+                            <p>Bo'shliqdagi kichik oroldan boshlab ulkan imperiya yarating. Avtomatlashtirilgan fermalar
+                                va maxsus topshiriqlar mavjud.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-users"></i> 73/150</span>
+                                <span class="item-tag">Hardcore</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item show" data-item-category="servers">
+                        <div class="item-card glass-card">
+                            <div class="item-badge server-status maintenance">Texnik Ish</div>
+                            <div class="item-icon-wrapper text-gold">
+                                <i class="fa-solid fa-shield"></i>
+                            </div>
+                            <h3>BedWars & Minigeymlar</h3>
+                            <p>Do'stlaringiz bilan jamoaviy janglar. Karavotni himoya qiling, dushmanlarni yo'q qiling
+                                va peshqadamlar jadvaliga kiring.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-users"></i> 32/150</span>
+                                <span class="item-tag">Tez orada</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-item-category="mods">
+                        <div class="item-card glass-card">
+                            <div class="item-badge download">Yuklash</div>
+                            <div class="item-icon-wrapper text-emerald">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                            <h3>Complementary Shaders (V1.5)</h3>
+                            <p>Minecraft grafikalarini mutlaqo yangi darajaga olib chiqing. Realistik suv, quyosh
+                                nurlari va dinamik soyalar to'plami.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-download"></i> 14.2k</span>
+                                <span class="item-tag">Grafika</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-item-category="mods">
+                        <div class="item-card glass-card">
+                            <div class="item-badge download">Yuklash</div>
+                            <div class="item-icon-wrapper text-cyan">
+                                <i class="fa-solid fa-screwdriver-wrench"></i>
+                            </div>
+                            <h3>Create Mod (Tehnik Mashinalar)</h3>
+                            <p>Minecraft dunyosida mexanizmlar, konveyerlar, aylanuvchi mexanizmlar va poezdlar qurish
+                                uchun eng ajoyib mod.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-download"></i> 8.9k</span>
+                                <span class="item-tag">Tehnologiya</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-item-category="mods">
+                        <div class="item-card glass-card">
+                            <div class="item-badge download">Yuklash</div>
+                            <div class="item-icon-wrapper text-gold">
+                                <i class="fa-solid fa-gauge-high"></i>
+                            </div>
+                            <h3>Sodium & Iris (FPS Boost)</h3>
+                            <p>Zaif kompyuterlar uchun Minecraft o'yinini optimallashtiruvchi mod. FPS miqdorini 3-4
+                                barobargacha oshirish imkoniyati.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-download"></i> 25.1k</span>
+                                <span class="item-tag">FPS Booster</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-item-category="maps">
+                        <div class="item-card glass-card">
+                            <div class="item-badge map-size">45 MB</div>
+                            <div class="item-icon-wrapper text-cyan">
+                                <i class="fa-solid fa-city"></i>
+                            </div>
+                            <h3>Tashkent City Klon Xaritasi</h3>
+                            <p>Toshkent shahridagi mashhur binolar va Tashkent City hududining Minecraft ichidagi
+                                professional nusxasi.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-star"></i> 4.9 (240)</span>
+                                <span class="item-tag">Ijodiy</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-item-category="maps">
+                        <div class="item-card glass-card">
+                            <div class="item-badge map-size">12 MB</div>
+                            <div class="item-icon-wrapper text-emerald">
+                                <i class="fa-solid fa-person-running"></i>
+                            </div>
+                            <h3>Parkour Legend (100 Bosqich)</h3>
+                            <p>Oson darajadan professional darajagacha bo'lgan 100 ta turli xil dinamik to'siqlarga ega
+                                bo'lgan parkour xaritasi.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-star"></i> 4.8 (510)</span>
+                                <span class="item-tag">Parkour</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-item-category="maps">
+                        <div class="item-card glass-card">
+                            <div class="item-badge map-size">30 MB</div>
+                            <div class="item-icon-wrapper text-gold">
+                                <i class="fa-solid fa-dungeon"></i>
+                            </div>
+                            <h3>Qal'adan Qochish (Adventure)</h3>
+                            <p>Qiziqarli syujet, jumboqlar va dushmanlar bilan to'la bo'lgan professional RPG sarguzasht
+                                xaritasi.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-star"></i> 4.7 (190)</span>
+                                <span class="item-tag">Sarguzasht</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-item-category="skins">
+                        <div class="item-card glass-card">
+                            <div class="item-badge download">Yuklash</div>
+                            <div class="item-icon-wrapper text-gold">
+                                <i class="fa-solid fa-user-ninja"></i>
+                            </div>
+                            <h3>O'zbek Milliy Choponli Teri</h3>
+                            <p>Milliy uslubdagi chiroyli to'n (chopon) va do'ppi kiygan, yuqori sifatda chizilgan
+                                Minecraft terisi.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-heart"></i> 1.2k</span>
+                                <span class="item-tag">64x64 HD</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-item-category="skins">
+                        <div class="item-card glass-card">
+                            <div class="item-badge download">Yuklash</div>
+                            <div class="item-icon-wrapper text-emerald">
+                                <i class="fa-solid fa-robot"></i>
+                            </div>
+                            <h3>Cyberpunk Steampunk Neon</h3>
+                            <p>Neon chiziqlari bo'lgan, zamonaviy robotlashtirilgan kiber-jangchi ko'rinishidagi
+                                futuristik teri.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-heart"></i> 950</span>
+                                <span class="item-tag">64x64 HD</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-item-category="skins">
+                        <div class="item-card glass-card">
+                            <div class="item-badge download">Yuklash</div>
+                            <div class="item-icon-wrapper text-cyan">
+                                <i class="fa-solid fa-helmet-safety"></i>
+                            </div>
+                            <h3>Nether Ritsari (Knight)</h3>
+                            <p>Netherit zirhlaridan ilhomlanib ishlangan, olovli va qorong'u elementlarga ega bo'lgan
+                                jangovar teri.</p>
+                            <div class="item-footer">
+                                <span class="item-stat"><i class="fa-solid fa-heart"></i> 2.1k</span>
+                                <span class="item-tag">128x128 Ultra</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-card">
+                    <div class="stat-num">15,000+</div>
+                    <div class="stat-label">Ro'yxatdan o'tganlar</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">99.9%</div>
+                    <div class="stat-label">Uptime barqarorlik</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">30+</div>
+                    <div class="stat-label">Noyob mod packlar</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">24/7</div>
+                    <div class="stat-label">Texnik Yordam</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Sizning savollaringiz</span>
+                <h2>Biz bilan <span class="gradient-text">Bog'lanish</span></h2>
+                <div class="header-divider"></div>
+                <p class="section-desc">Loyihaga oid takliflaringiz yoki texnik savollaringiz bormi? Yozib qoldiring!
+                </p>
+            </div>
+
+            <div class="contact-wrapper glass-panel">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Ismingiz</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="name" placeholder="Masalan: Jahongir" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="telegram">Telegram Username</label>
+                            <div class="input-wrapper">
+                                <i class="fa-brands fa-telegram"></i>
+                                <input type="text" id="telegram" placeholder="@username" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Mavzu</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                            <input type="text" id="subject" placeholder="Loyiha bo'yicha taklif, xatoliklar..."
+                                required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Xabaringiz</label>
+                        <div class="input-wrapper text-area-wrapper">
+                            <i class="fa-solid fa-message"></i>
+                            <textarea id="message" rows="5" placeholder="Xabaringizni bu yerga to'liqroq yozing..."
+                                required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block btn-glow submit-btn">
+                        <i class="fa-solid fa-paper-plane"></i> Xabarni Yuborish
+                    </button>
+                    <div id="form-feedback" class="form-feedback"></div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">
+                    <i class="fa-solid fa-cube"></i> MINE<span>UZ</span>
+                </a>
+                <p>O'zbekistondagi eng barqaror va professional Minecraft hamjamiyati. Jahongir Abduraxmonov Oripovich
+                    boshchiligida.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Tezkor Havolalar</h4>
+                <ul>
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#categories">Kategoriyalar</a></li>
+                    <li><a href="#contact">Bog'lanish</a></li>
+                </ul>
+            </div>
+            <div class="footer-disclaimer">
+                <h4>Rasmiy bildirishnoma</h4>
+                <p>Ushbu portal Mojang Studios yoki Microsoft kompaniyalariga bog'liq emas va ular tomonidan
+                    tasdiqlanmagan. Minecraft brendiga oid barcha huquqlar Mojang Studios ga tegishli.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MineUZ. Barcha huquqlar himoyalangan. Tuzuvchi va administrator: <strong>Jahongir
+                    Abduraxmonov Oripovich</strong>.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
